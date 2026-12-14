@@ -8,7 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: npm ci
-      - run: npx playwright test --project=api
+      - run: npx playwright test --project=chromium
   e2e:
     needs: api
     runs-on: self-hosted
@@ -16,4 +16,4 @@ jobs:
       - uses: actions/checkout@v4
       - run: npm ci
       - run: npx playwright install chromium
-      - run: npx playwright test --project=e2e
+      - run: npx playwright test --project=chromium
